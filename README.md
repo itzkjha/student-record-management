@@ -1,5 +1,7 @@
 # Student Record Management
 
+[![Verify](https://github.com/itzkjha/student-record-management/actions/workflows/verify.yml/badge.svg)](https://github.com/itzkjha/student-record-management/actions/workflows/verify.yml)
+
 **C++17 · Doubly linked list · Validated console input**
 
 A session-based record manager by Krishna Jha. It makes pointer ownership, bidirectional links and insertion sorting visible through a small command-line application rather than hiding them behind a database.
@@ -36,7 +38,7 @@ See [four source-based diagrams and complexity](docs/architecture.md). Layout: `
 
 ## Verified behavior
 
-Latest local Clang 21 build: **109 distinct assertions passed**, then the **same 109 passed under ASan/UBSan**. Zero compiler warnings, zero reported sanitizer errors and zero live nodes remained in the harness. This is bounded verification, not an exhaustive memory-safety guarantee. CI is prepared but has not run on GitHub.
+Latest local Clang 21 build: **109 distinct assertions passed**, then the **same 109 passed under ASan/UBSan**. Zero compiler warnings, zero reported sanitizer errors and zero live nodes remained in the harness. This is bounded verification, not an exhaustive memory-safety guarantee. [Hosted CI passed](https://github.com/itzkjha/student-record-management/actions/runs/49537912559); detailed local and hosted evidence remains separate.
 
 [Verification and commands](docs/verification.md) · [Coverage and unexecuted checks](docs/test-plan.md) · [CI](docs/ci.md)
 

@@ -2,7 +2,7 @@
 
 The included build script was freshly executed with SANITIZE=1 in an isolated copy. 109 distinct assertions passed normally and the same 109 passed with AddressSanitizer/UndefinedBehaviorSanitizer; zero compiler warnings/reported sanitizer errors and zero live nodes remained. A fresh synthetic add/sort/search/update/delete/display session is included as text, not a terminal screenshot. Reproduce it after building with ./build/student-record-management < assets/demonstrations/session-input.txt. Apple leaks was not rerun.
 
-All 13 technical diagrams across the portfolio were rendered and inspected in light/dark variants with Mermaid CLI 12.2.0 and a local headless browser. GitHub-native rendering and hosted CI remain unverified.
+All 13 technical diagrams across the portfolio were rendered and inspected in light/dark variants with Mermaid CLI 12.2.0 and a local headless browser. Hosted CI subsequently passed; GitHub-native Mermaid rendering remains a separate rendering check.
 
 ## Earlier recorded baseline
 
@@ -15,4 +15,8 @@ Run `./build.sh` for normal verification and `SANITIZE=1 ./build.sh` for support
 
 ## Reproduction boundaries
 
-Commands match the included scripts and configuration. The results above describe recorded executions, not a new test run whenever this document changes. Fresh setup on a second computer and hosted CI remain unverified. Mermaid definitions were checked against implementation relationships; local light/dark rendering has been inspected; GitHub-native rendering remains unverified.
+Commands match the included scripts and configuration. The results above describe recorded executions, not a new test run whenever this document changes. A fresh manual setup on a second computer remains unverified; hosted CI subsequently passed. Mermaid definitions were checked against implementation relationships; local light/dark rendering has been inspected; GitHub-native rendering remains unverified.
+
+## Hosted publication verification
+
+[Verify run](https://github.com/itzkjha/student-record-management/actions/runs/49537912559) passed for `4ebf0f654a5e87a3b24b1b1e621c6710de189620`. C++17 build passed; 109 assertions passed normally and the same 109 passed under ASan/UBSan, with all nodes released.
