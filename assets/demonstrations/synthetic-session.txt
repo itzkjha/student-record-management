@@ -1,0 +1,64 @@
+Student Record Management System - Doubly Linked List
+Records are kept for this session only.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: Name (1-100 characters): GPA (0.00-4.00): Student added.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: Name (1-100 characters): GPA (0.00-4.00): Student added.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: Name (1-100 characters): GPA (0.00-4.00): Student added.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Records sorted by ID.
+ID | Name | GPA
+10 | Synthetic Alpha | 4.00
+20 | Synthetic Beta | 2.00
+30 | Synthetic Gamma | 3.00
+Total records: 3
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: 20 | Synthetic Beta | 2.00
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: Name (1-100 characters): GPA (0.00-4.00): Student updated; ID unchanged.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: Student deleted.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: ID | Name | GPA
+10 | Synthetic Alpha | 4.00
+20 | Synthetic Updated | 3.50
+Total records: 2
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Goodbye. Session records are not saved.

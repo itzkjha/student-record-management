@@ -1,0 +1,11 @@
+flowchart TD
+    Start["current = second node"] --> More{"current exists?"}
+    More -->|no| Check["Validate final integrity"]
+    More -->|yes| Save["Save nextUnsorted"]
+    Save --> Scan["Walk prev while predecessor ID is greater"]
+    Scan --> Move{"Position changed?"}
+    Move -->|yes| Detach["Detach current; repair old neighbors/tail"]
+    Detach --> Insert["Insert after position, or before head"]
+    Move -->|no| Advance["current = nextUnsorted"]
+    Insert --> Advance
+    Advance --> More

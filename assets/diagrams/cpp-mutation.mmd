@@ -1,0 +1,16 @@
+flowchart TD
+    subgraph Append["Append after duplicate check"]
+        V["Validate record and scan ID"] --> Alloc["Construct new node before mutation"]
+        Alloc --> Tail{"Existing tail?"}
+        Tail -->|yes| Link["oldTail.next = new; new.prev = oldTail"]
+        Tail -->|no| Head["head = new"]
+        Link --> Finish["tail = new; increment size"]
+        Head --> Finish
+    end
+    subgraph Remove["Delete located node"]
+        Find["Find node by ID"] --> Missing{"Found?"}
+        Missing -->|no| Return["Return false"]
+        Missing -->|yes| Prev["Repair predecessor.next or head"]
+        Prev --> Next["Repair successor.prev or tail"]
+        Next --> Free["Delete node; decrement size"]
+    end

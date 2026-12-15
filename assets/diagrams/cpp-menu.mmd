@@ -1,0 +1,10 @@
+flowchart TD
+    Menu["Read menu choice"] --> Input{"Valid input?"}
+    Input -->|invalid| Menu
+    Input -->|EOF or exit| Cleanup["Destroy list and release nodes"]
+    Input -->|operation| Args["Read validated arguments"]
+    Args --> Op["Add / find / update / remove / display / sort"]
+    Op --> Result["Print operation result"]
+    Result --> Menu
+    classDef focus stroke:#0891b2,stroke-width:2px;
+    class Op,Cleanup focus;

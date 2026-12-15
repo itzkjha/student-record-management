@@ -1,0 +1,25 @@
+Student Record Management System - Doubly Linked List
+Records are kept for this session only.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Invalid integer. Enter 0 through 6.
+Choice: Invalid integer. Enter 0 through 6.
+Choice: Student ID: Name (1-100 characters): GPA (0.00-4.00): Invalid GPA. Enter a finite number from 0.00 through 4.00.
+GPA (0.00-4.00): Student added.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Student ID: Duplicate ID. Record not added.
+
+1 Add student       2 Display students
+3 Search by ID      4 Update name and GPA
+5 Delete by ID      6 Sort by ID and display
+0 Exit
+Choice: Goodbye. Session records are not saved.
+
+Process exit status: 0
